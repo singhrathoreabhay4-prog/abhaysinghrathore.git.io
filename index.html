@@ -3,13 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Abhay Singh Rathore | Data Annotation & QA Portfolio</title>
+  <title>Abhay Singh Rathore | Data Annotation &amp; QA Portfolio</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+
   <header class="hero">
     <div class="container">
-      <p class="eyebrow">Himachal Pradesh, India</p>
+      <span class="badge">Himachal Pradesh, India • Data Annotation &amp; QA</span>
       <h1>Abhay Singh Rathore</h1>
       <p class="bio">
         Hi, I’m Abhay Singh Rathore, an Audio Data Annotator and Quality Reviewer based in
@@ -20,18 +23,25 @@
         ground-truth datasets and training teams to deliver accurate, scalable AI models.
       </p>
       <div class="cta-row">
-        <a href="#projects" class="btn primary">View Projects</a>
-        <a href="#contact" class="btn secondary">Contact</a>
+        <a href="#projects" class="btn primary">Explore Projects</a>
+        <a href="#skills" class="btn ghost">Skills</a>
+        <a href="#contact" class="btn ghost">Get in Touch</a>
       </div>
     </div>
   </header>
 
   <main class="container">
     <section id="projects" class="section">
-      <h2>Projects &amp; Experience</h2>
+      <div class="section-head">
+        <h2>Projects &amp; Experience</h2>
+        <p>Selected work in speech quality auditing, Python automation, and annotation setups.</p>
+      </div>
 
       <article class="card">
-        <h3>Speech Quality Auditing &amp; Annotation Pipeline (Wadhwani AI / IIT Mandi iHub)</h3>
+        <div class="card-top">
+          <h3>Speech Quality Auditing &amp; Annotation Pipeline (Wadhwani AI / IIT Mandi iHub)</h3>
+          <span class="tag">Audio QA &amp; Review</span>
+        </div>
         <p class="meta">Audio Data Annotator &amp; Batch 5 Quality Reviewer</p>
         <ul>
           <li>Audited and evaluated speech datasets across noisiness, voice naturalness, discontinuity, loudness, and overall quality.</li>
@@ -40,7 +50,10 @@
       </article>
 
       <article class="card">
-        <h3>Automated Data &amp; Document Processing Utilities (Python)</h3>
+        <div class="card-top">
+          <h3>Automated Data &amp; Document Processing Utilities (Python)</h3>
+          <span class="tag">Python Scripting</span>
+        </div>
         <p class="meta">Python (openpyxl, weasyprint), Git</p>
         <ul>
           <li>Built Python scripts to clean and format structured data into standardized Excel workbooks and PDF reports.</li>
@@ -49,7 +62,10 @@
       </article>
 
       <article class="card">
-        <h3>Computer Vision &amp; Annotation Environment Setup</h3>
+        <div class="card-top">
+          <h3>Computer Vision &amp; Annotation Environment Setup</h3>
+          <span class="tag">Tooling &amp; Vision</span>
+        </div>
         <p class="meta">Label Studio, Docker, Ultralytics YOLO, MediaPipe, OpenCV, Cloudflare Tunnels</p>
         <ul>
           <li>Set up self-hosted Label Studio workflows using Docker and Cloudflare Tunnels alongside YOLO, MediaPipe, and OpenCV experiments.</li>
@@ -59,17 +75,21 @@
     </section>
 
     <section id="skills" class="section">
-      <h2>Skills</h2>
+      <div class="section-head">
+        <h2>Skills</h2>
+        <p>Core capabilities across annotation quality, scripting, databases, and tooling.</p>
+      </div>
+
       <div class="skills-grid">
-        <div class="card">
+        <div class="card skill-card">
           <h3>Data Annotation &amp; QA</h3>
           <p>Audio Quality Auditing, Calibration &amp; Edge-Case Resolution, Ground-Truth Evaluation, Label Studio, Inter-Annotator Agreement</p>
         </div>
-        <div class="card">
+        <div class="card skill-card">
           <h3>Programming &amp; ML Tools</h3>
           <p>Python, OpenCV, Ultralytics YOLO, MediaPipe, openpyxl, weasyprint</p>
         </div>
-        <div class="card">
+        <div class="card skill-card">
           <h3>Databases &amp; Infrastructure</h3>
           <p>SQL, MongoDB, Git &amp; GitHub, Docker, Cloudflare Tunnels</p>
         </div>
@@ -77,13 +97,24 @@
     </section>
 
     <section id="contact" class="section">
-      <h2>Contact</h2>
-      <p>Replace the placeholder email and GitHub username below before publishing:</p>
-      <ul>
-        <li>Email: <a href="singhrathoreabhay4@gmail.com">singhrathoreabhay4@gmail.com</a></li>
-        <li>GitHub: <a href="https://github.com/singhrathoreabhay4-prog" target="_blank" rel="noopener">singhrathoreabhay4-prog</a></li>
-      </ul>
+      <div class="section-head">
+        <h2>Contact</h2>
+        <p>Update the email placeholder below with your real email address before pushing.</p>
+      </div>
+
+      <div class="card contact-card">
+        <ul>
+          <li>Email: <a href="mailto:your-real-email@example.com">your-real-email@example.com</a></li>
+          <li>GitHub: <a href="https://github.com/singhrathoreabhay4-prog" target="_blank" rel="noopener">github.com/singhrathoreabhay4-prog</a></li>
+        </ul>
+      </div>
     </section>
   </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Built with HTML &amp; CSS • Hosted on GitHub Pages</p>
+    </div>
+  </footer>
 </body>
 </html>
